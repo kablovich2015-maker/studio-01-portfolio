@@ -4,7 +4,7 @@
 
 ## Что уже подготовлено
 - Отдельные title и description для главной и каждой страницы кейса.
-- Canonical URL для пяти HTML-страниц.
+- Canonical URL для всех HTML-страниц.
 - Open Graph и Twitter summary metadata.
 - JSON-LD: WebSite, Organization и CreativeWork для страниц кейсов.
 - XML Sitemap: https://kablovich2015-maker.github.io/studio-01-portfolio/sitemap.xml

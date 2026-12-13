@@ -19,3 +19,15 @@ kablovich2015@gmail.com
 
 ## Analytics
 Счётчик пока не активирован. См. [ANALYTICS_SETUP.md](ANALYTICS_SETUP.md). Не добавляйте в открытый репозиторий пароли, токены и приватные данные.
+
+
+## SEO and content
+- [XML sitemap](sitemap.xml)
+- [SEO setup for Google and Yandex](SEO_SETUP.md)
+- [Social media content plan](SOCIAL_CONTENT.md)
+- [Public market research](MARKET_RESEARCH.md)
+
+## Practical guides
+- [Presentation design](guides/presentation-design.html)
+- [Word document formatting](guides/word-formatting.html)
+- [Social media visuals](guides/social-media-visuals.html)
