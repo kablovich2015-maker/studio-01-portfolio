@@ -49,3 +49,9 @@
 - Яндекс Вебмастер: https://www.yandex.ru/support/webmaster/ru/service/info
 - Яндекс Sitemap: https://yandex.ru/support/webmaster/ru/controlling-robot/sitemap
 - Яндекс подтверждение прав: https://yandex.ru/support/webmaster/ru/service/rights
+
+
+## Alternative plain-text sitemap
+A plain-text sitemap is also available at:
+`https://kablovich2015-maker.github.io/studio-01-portfolio/sitemap.txt`
+It contains one absolute HTML page URL per line. Google supports this format for HTML and other indexable textual pages. If the XML sitemap continues to report a processing error, submit `sitemap.txt` as a separate sitemap in Search Console. Keep the XML version too; the text file is a diagnostic fallback, not a confirmed fix.
