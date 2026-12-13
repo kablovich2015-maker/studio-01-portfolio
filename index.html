@@ -204,6 +204,16 @@ button{cursor:pointer}
 .hero{min-height:0;padding:58px 0 85px}.hero h1{font-size:clamp(48px,13vw,69px)}.hero-lead{font-size:13px}.hero-meta{gap:15px}.hero-visual{min-height:365px}.orbit{width:310px;height:310px}.glass-card{padding:16px}.preview-title{font-size:25px}.float-chip.one{right:0;top:10px}.float-chip.two{left:0;bottom:14px}.scroll-hint{bottom:22px}
 .section{padding:65px 0}.section-head{display:block}.section-intro{margin-top:16px}.project-grid{grid-template-columns:1fr}.project.large{grid-column:auto}.project.large .project-art{height:275px}.project-art{height:210px}.project-info{padding:17px}.services-grid{grid-template-columns:1fr}.service{min-height:195px}.process{grid-template-columns:1fr 1fr}.process-item{padding:17px 14px;min-height:160px}.cta-panel{padding:27px 20px;gap:25px}.cta-panel h2{font-size:37px}.contact-form{grid-template-columns:1fr}.field.full,.form-actions{grid-column:auto}.footer{font-size:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}#particles,.pointer-glow{display:none}}
+
+.case-link{display:inline-flex;margin-top:12px;color:var(--lime);font:9px 'DM Mono',monospace;border-bottom:1px solid rgba(195,255,102,.3);padding-bottom:4px}
+.downloads-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.download-card{padding:18px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#111a25,#0b1118);transition:transform .25s,border-color .25s}
+.download-card:hover{transform:translateY(-5px);border-color:rgba(195,255,102,.4)}
+.download-card small{color:var(--lime);font:9px 'DM Mono',monospace;letter-spacing:.1em}
+.download-card b{display:block;margin:10px 0 6px;font-size:13px}
+.download-card p{font-size:10px;color:#91a1b2;min-height:36px;margin:0 0 13px}
+.download-card a{font:10px 'DM Mono',monospace;color:var(--mint)}
+@media(max-width:650px){.downloads-grid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -247,6 +257,16 @@ button{cursor:pointer}
   <article class="project reveal" data-tilt data-category="layout" data-title="Прайс-лист услуг" data-tag="LAYOUT / CONCEPT" data-description="Демонстрационный лист услуг с группировкой информации, визуальными уровнями и акцентами на ключевых элементах." data-format="PNG · Демонстрационная работа"><button class="project-open" type="button">Подробнее ↗</button><div class="project-art"><div class="price-art"><b>STUDIO 01 / SERVICE SHEET</b><div class="price-line"></div><div class="price-line"></div><div class="price-line"></div><div class="price-line"></div></div></div><div class="project-info"><div><div class="project-label">LAYOUT / CONCEPT</div><h3>Прайс-лист</h3><p>Сетка · Типографика · Иерархия</p></div><span class="project-number">04</span></div></article>
  </div>
 </section>
+
+<section class="section" id="downloads">
+ <div class="section-head reveal"><div><div class="section-kicker">02 — TAKE A CLOSER LOOK</div><h2>Скачайте<br>демонстрационные файлы.</h2></div><p class="section-intro">Векторные исходники SVG можно открыть в браузере или редактировать в совместимом графическом редакторе. Все образцы — концепты для вымышленных тем и брендов.</p></div>
+ <div class="downloads-grid">
+  <article class="download-card reveal"><small>01 / SLIDES</small><b>Обложка презентации</b><p>Цифровая безопасность · SVG 1200 × 760</p><a data-umami-event="download-digital-safety" href="assets/sample-digital-safety.svg" download>Скачать SVG ↓</a></article>
+  <article class="download-card reveal delay-1"><small>02 / PRINT</small><b>Плакат кофейни</b><p>Мята & Зёрна · вертикальный SVG</p><a data-umami-event="download-coffee-poster" href="assets/sample-coffee-poster.svg" download>Скачать SVG ↓</a></article>
+  <article class="download-card reveal delay-2"><small>03 / SOCIAL</small><b>Пост для соцсетей</b><p>Квадратный макет · SVG 1080 × 1080</p><a data-umami-event="download-coffee-social" href="assets/sample-coffee-social.svg" download>Скачать SVG ↓</a></article>
+  <article class="download-card reveal delay-3"><small>04 / LAYOUT</small><b>Каталог услуг</b><p>Векторный макет · SVG 1200 × 850</p><a data-umami-event="download-service-sheet" href="assets/sample-service-sheet.svg" download>Скачать SVG ↓</a></article>
+ </div>
+</section>
 <section class="section" id="services">
  <div class="section-head reveal"><div><div class="section-kicker">02 — WHAT WE DO</div><h2>Фокус на деталях.<br>Смысл — в целом.</h2></div><p class="section-intro">Берём исходные материалы, разбираемся в задаче и превращаем информацию в удобный и цельный визуальный формат.</p></div>
  <div class="services-grid">
@@ -278,7 +298,7 @@ button{cursor:pointer}
 </section>
 <section class="section" id="contact">
  <div class="cta-panel reveal">
-  <div><div class="section-kicker">05 — START SOMETHING</div><h2>Есть задача?<br>Давайте придадим ей форму.</h2><p>Заполните несколько полей — мы сформируем письмо с брифом. Почта открывается в вашем почтовом приложении, а перед отправкой вы сможете всё проверить.</p><a class="email-direct" href="mailto:kablovich2015@gmail.com?subject=STUDIO%2001%20%E2%80%94%20%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%83">✉ kablovich2015@gmail.com ↗</a></div>
+  <div><div class="section-kicker">05 — START SOMETHING</div><h2>Есть задача?<br>Давайте придадим ей форму.</h2><p>Заполните несколько полей — мы сформируем письмо с брифом. Почта открывается в вашем почтовом приложении, а перед отправкой вы сможете всё проверить.</p><a class="email-direct" data-umami-event="email-contact" href="mailto:kablovich2015@gmail.com?subject=STUDIO%2001%20%E2%80%94%20%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%83">✉ kablovich2015@gmail.com ↗</a></div>
   <form class="contact-form" id="briefForm">
    <div class="field"><label for="clientName">Как к вам обращаться</label><input id="clientName" name="name" placeholder="Ваше имя" autocomplete="name"></div>
    <div class="field"><label for="clientEmail">Ваша почта для ответа</label><input id="clientEmail" name="email" type="email" placeholder="name@example.com" autocomplete="email"></div>
@@ -320,6 +340,10 @@ button{cursor:pointer}
  projects.forEach(p=>{p.querySelector('.project-open').addEventListener('click',()=>openProject(p));p.addEventListener('keydown',e=>{if(e.key==='Enter')openProject(p)})});
  close.addEventListener('click',closeProject);modal.addEventListener('click',e=>{if(e.target===modal)closeProject()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeProject()});
  document.getElementById('modalContact').addEventListener('click',closeProject);
+ 
+ // Add direct links to individual case-study pages.
+ const casePages={slides:'digital-safety.html',print:'coffee-poster.html',social:'coffee-social.html',layout:'service-sheet.html'};
+ document.querySelectorAll('[data-category]').forEach(p=>{const name=casePages[p.dataset.category];if(!name)return;const a=document.createElement('a');a.className='case-link';a.href='projects/'+name;a.textContent='Открыть полный кейс ↗';a.dataset.umamiEvent='open-case-'+p.dataset.category;const slot=p.querySelector('.project-info > div');if(slot)slot.appendChild(a)});
  // FAQ accordions
  document.querySelectorAll('.faq-question').forEach(btn=>btn.addEventListener('click',()=>{const item=btn.closest('.faq-item'),open=item.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.querySelector('span:last-child').textContent=open?'−':'＋'}));
  // Brief form: builds a draft for the public business inbox; does not send automatically.
