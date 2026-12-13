@@ -31,3 +31,7 @@ kablovich2015@gmail.com
 - [Presentation design](guides/presentation-design.html)
 - [Word document formatting](guides/word-formatting.html)
 - [Social media visuals](guides/social-media-visuals.html)
+
+
+## Alternative text sitemap
+If Search Console cannot process the XML sitemap, try submitting [`sitemap.txt`](sitemap.txt), containing one absolute page URL per line.
